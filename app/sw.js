@@ -19,7 +19,7 @@
 // - Nova različica se namesti v ozadju in počaka. Aktivira se, ko uporabnik
 //   pritisne »Osveži« ali ko so vsa okna aplikacije zaprta.
 
-const VERSION = "c83f9f5a9634";
+const VERSION = "aed08939bcee";
 const CACHE = 'kopilot-' + VERSION;
 // [{ u: pot ali polni URL, h: zgoščena vsebina }]
 const FILES = [
@@ -1564,7 +1564,7 @@ const FILES = [
   },
   {
     "u": "main.dart.js",
-    "h": "a2ae652078a5d10b"
+    "h": "2016d9970067c0d9"
   },
   {
     "u": "manifest.json",
