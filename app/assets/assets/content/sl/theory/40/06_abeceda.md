@@ -1,4 +1,4 @@
-Črke in številke v radijski zvezi izgovarjamo z besedami, ki se ne zamenjajo tudi ob slabem sprejemu. Zapis je po ICAO (Alfa in Juliett sta namenoma zapisana tako).
+Črke in številke v radijski zvezi izgovarjamo z besedami, ki se ne zamenjajo tudi ob slabem sprejemu. Zapis besed je po ICAO (Alfa in Juliett sta namenoma zapisana tako), izgovorjava po prosojnicah tečaja Radiotelefonija (AK Celje, 2025).
 
 ## Letalska abeceda
 
@@ -13,14 +13,14 @@
 | G | Golf | golf |
 | H | Hotel | hotel |
 | I | India | indija |
-| J | Juliett | džuliet |
+| J | Juliett | đuliet |
 | K | Kilo | kilo |
 | L | Lima | lima |
 | M | Mike | majk |
 | N | November | november |
 | O | Oscar | oskar |
 | P | Papa | papa |
-| Q | Quebec | kebek |
+| Q | Quebec | kvibek |
 | R | Romeo | romeo |
 | S | Sierra | siera |
 | T | Tango | tango |
@@ -35,18 +35,18 @@
 
 | Znak | Beseda | Izgovorjava |
 |---|---|---|
-| 0 | ZERO | ziro |
-| 1 | ONE | uan |
+| 0 | ZERO | zero |
+| 1 | ONE | van |
 | 2 | TWO | tu |
 | 3 | THREE | tri |
-| 4 | FOUR | fauer |
+| 4 | FOUR | for |
 | 5 | FIVE | fajf |
 | 6 | SIX | siks |
 | 7 | SEVEN | seven |
-| 8 | EIGHT | ejt |
+| 8 | EIGHT | eit |
 | 9 | NINE | najner |
-| , (decimalna vejica) | DECIMAL | dejsimal |
+| , (decimalna vejica) | DECIMAL | desimal |
 | 100 | HUNDRED | handred |
-| 1000 | THOUSAND | tauzent |
+| 1000 | THOUSAND | tausant |
 
 Pazi na števila, ki jih radi izgovorimo po angleško: devetica je **najner**, trojka **tri** in petica **fajf**.

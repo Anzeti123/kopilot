@@ -19,7 +19,7 @@
 // - Nova različica se namesti v ozadju in počaka. Aktivira se, ko uporabnik
 //   pritisne »Osveži« ali ko so vsa okna aplikacije zaprta.
 
-const VERSION = "4675e9dd2f4d";
+const VERSION = "c83f9f5a9634";
 const CACHE = 'kopilot-' + VERSION;
 // [{ u: pot ali polni URL, h: zgoščena vsebina }]
 const FILES = [
@@ -29,11 +29,11 @@ const FILES = [
   },
   {
     "u": "assets/AssetManifest.bin",
-    "h": "e4b2fef4101f8c82"
+    "h": "e9fffad1bf06c856"
   },
   {
     "u": "assets/AssetManifest.bin.json",
-    "h": "c0950c1fa978ed0f"
+    "h": "46680394ba11e6ed"
   },
   {
     "u": "assets/assets/branding/logo_symbol.png",
@@ -340,7 +340,7 @@ const FILES = [
   },
   {
     "u": "assets/assets/content/sl/questions/40_communication.json",
-    "h": "7e4aadf36b39774f"
+    "h": "907c917c075d11e5"
   },
   {
     "u": "assets/assets/content/sl/questions/51_principles_of_flight_aeroplane.json",
@@ -356,11 +356,11 @@ const FILES = [
   },
   {
     "u": "assets/assets/content/sl/questions/80_aircraft_general_knowledge.json",
-    "h": "1a481b58c77d7a6b"
+    "h": "c2c7fe251b1294c9"
   },
   {
     "u": "assets/assets/content/sl/questions/90_navigation.json",
-    "h": "f6328d32227e82aa"
+    "h": "9fec29fd648f0317"
   },
   {
     "u": "assets/assets/content/sl/questions/images/E10-200511-00254_alw-020.png",
@@ -815,7 +815,7 @@ const FILES = [
   },
   {
     "u": "assets/assets/content/sl/theory/40/06_abeceda.md",
-    "h": "7088d21424ffdca0"
+    "h": "bd3852f6297bba71"
   },
   {
     "u": "assets/assets/content/sl/theory/40/07_stevila.md",
@@ -995,7 +995,7 @@ const FILES = [
   },
   {
     "u": "assets/assets/content/sl/theory/60/02_vitel.md",
-    "h": "2eff9f512777b486"
+    "h": "81c5ea81ece510d9"
   },
   {
     "u": "assets/assets/content/sl/theory/60/03_aerovlek.md",
@@ -1043,8 +1043,8 @@ const FILES = [
     "l": 1
   },
   {
-    "u": "assets/assets/content/sl/theory/60/img/vitel.png",
-    "h": "c8fb44e7319d55ec",
+    "u": "assets/assets/content/sl/theory/60/img/winch_launch.png",
+    "h": "9c9972c8d0427a12",
     "l": 1
   },
   {

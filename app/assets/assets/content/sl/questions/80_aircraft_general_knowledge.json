@@ -778,7 +778,7 @@
     "subjectName": "Aircraft General Knowledge",
     "lo": "82.3.2.2.2",
     "loText": "Describe the 'turning error' and determine required indication the roll out on a desired heading",
-    "question": "An aircraft in the northern hemisphere intends to turn on the shortest way from a heading of 360° to a heading of 270°.\nAt approximately which indication of the magnetic compass should the turn be terminated?",
+    "question": "Letalo na severni polobli želi po najkrajši poti zaviti s smeri 360° na smer 270°.\nPri približno katerem prikazu magnetnega kompasa naj zavoj zaključi?",
     "answers": [
       "270°",
       "360°",

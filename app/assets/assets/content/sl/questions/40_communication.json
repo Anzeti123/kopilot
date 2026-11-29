@@ -602,7 +602,7 @@
     "subjectName": "Communication",
     "lo": "40.1.2.5.2",
     "loText": "Recognise, describe and use the correct standard phraseology for each phase of a VFR flight: before taxi,  taxi, departure,  en route, circuit, final, landing, after landing",
-    "question": "What phrase is used by a pilot to inform the tower about a go-around?",
+    "question": "Katero frazo uporabi pilot, ko stolpu sporoči, da gre na ponovni krog (go-around)?",
     "answers": [
       "Going around",
       "No landing",

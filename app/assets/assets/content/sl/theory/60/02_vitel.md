@@ -8,7 +8,7 @@ opis: ASK 21 v strmem vzpenjanju pri vzletu z vitlom. Foto: Marek Ślusarczyk (T
 ```
 
 ```slika
-src: img/vitel.png
+src: img/winch_launch.png
 opis: Faze vzleta z vitlom
 ```
 
